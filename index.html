@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Marchesini di Roverbella · Souvenirs &amp; Presentes · Holambra</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Souvenirs e presentes de Holambra: cerâmica artesanal, porcelana azul e branca, madeira Wood, Tucumã Ateliê e doces Sweet Valley.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14275e;--navy2:#0c1a40;--gold:#c9a227;--gold2:#e8cf7a;--sky:#eef3fb;--hydr:#4a82d6;--red:#9b1c24;--ink:#1b2340;--line:#dbe3f2;--green:#12804a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--sky);line-height:1.5}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif}
+a{color:inherit}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.topbar{background:var(--navy2);color:var(--gold2);font-size:.82rem;text-align:center;padding:6px 12px}
+header{background:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:30}
+.hrow{display:flex;align-items:center;gap:18px;padding:8px 16px;max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo img{width:66px;height:66px}
+.logo .nm{font-family:"Cormorant Garamond",serif;font-weight:700;color:var(--red);font-size:1.5rem;line-height:1}
+.logo .sb{font-size:.72rem;color:var(--navy)}
+.search{flex:1;display:flex;max-width:560px}
+.search input{flex:1;min-width:0;padding:11px 16px;border:2px solid var(--line);border-right:0;border-radius:999px 0 0 999px;font:inherit;background:var(--sky)}
+.search button{background:var(--navy);color:#fff;border:0;border-radius:0 999px 999px 0;padding:0 20px;font-weight:700}
+.cartbtn{margin-left:auto;background:var(--navy);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:700;display:flex;gap:8px;align-items:center}
+.cartbtn span{background:var(--gold);color:var(--navy2);border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:.8rem;padding:0 6px}
+nav.cats{background:var(--navy);overflow-x:auto;white-space:nowrap}
+nav.cats .wrap{display:flex;gap:4px}
+nav.cats a{color:#fff;text-decoration:none;padding:11px 14px;font-size:.92rem;font-weight:500}
+nav.cats a:hover{color:var(--gold2)}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--navy2),var(--navy) 65%,#27458f);color:#fff;padding:32px 0}
+.hero .wrap{display:grid;grid-template-columns:1fr 440px;gap:32px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.02;font-style:italic}
+.hero p{margin:14px 0 22px;color:#dbe6fb;max-width:46ch}
+.btn{display:inline-block;background:var(--gold);color:var(--navy2);border:0;border-radius:999px;padding:12px 26px;font-weight:800;text-decoration:none}
+.btn:hover{background:var(--gold2)}
+.btn.alt{background:transparent;border:2px solid var(--gold2);color:#fff;margin-left:8px}
+.car{position:relative;border-radius:16px;overflow:hidden;border:3px solid var(--gold);background:#000;aspect-ratio:820/900}
+.car .sl{position:absolute;inset:0;opacity:0;transition:opacity .6s}
+.car .sl.on{opacity:1}
+.car img{width:100%;height:100%;object-fit:cover;display:block}
+.car .ar{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.85);border:0;width:38px;height:38px;border-radius:50%;font-size:1.4rem;color:var(--navy)}
+.car .l{left:8px}.car .r{right:8px}
+.dots{position:absolute;bottom:10px;left:0;right:0;display:flex;gap:7px;justify-content:center}
+.dots i{width:9px;height:9px;border-radius:50%;background:#fff8;cursor:pointer}.dots i.on{background:var(--gold)}
+.perks{background:#fff;border-bottom:1px solid var(--line)}
+.perks .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 18px;padding:12px 16px;font-size:.9rem;color:var(--navy)}
+.perks b{display:block}
+section{padding:30px 0 6px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+h2{font-size:2rem;color:var(--navy);font-style:italic}
+.sh a{color:var(--hydr);font-weight:700;font-size:.9rem;text-decoration:none}
+/* categorias */
+.ctiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.ct{background:#fff;border-radius:14px;border:1px solid var(--line);overflow:hidden;text-align:center;text-decoration:none;color:var(--navy);font-weight:700}
+.ct img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.ct span{display:block;padding:10px 6px}
+.ct:hover{border-color:var(--gold)}
+/* produtos */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,235px);gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x proximity}
+.rail .card{scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:16px}
+.card{background:#fff;border-radius:12px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;position:relative}
+.card:hover{box-shadow:0 6px 22px #14275e22}
+.ph{aspect-ratio:1;background:#e5ecf8;border:0;padding:0;display:block;width:100%}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.off{position:absolute;left:10px;top:10px;background:var(--green);color:#fff;font-size:.74rem;font-weight:800;padding:3px 9px;border-radius:6px}
+.cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.cb small{color:#5b6890;font-size:.78rem}
+.cb h3{font-size:1.18rem;line-height:1.12;color:var(--navy);font-family:Figtree,sans-serif;font-weight:700;font-size:.98rem}
+.old{color:#8a93b0;text-decoration:line-through;font-size:.82rem;margin-top:6px}
+.pr{font-size:1.4rem;font-weight:800;color:var(--ink);line-height:1.1}
+.pr.s{margin-top:6px}
+.par{font-size:.8rem;color:var(--green)}
+.add{margin-top:10px;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:9px;font-weight:700}
+.add:hover{background:var(--hydr)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:7px 16px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:#51608a;padding:30px}
+.about{background:#fff;margin-top:34px;padding:36px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+footer{background:var(--navy2);color:#c8d5f2;padding:32px 0 26px;font-size:.93rem}
+footer a{color:var(--gold2)}footer .serif{color:#fff;font-size:1.5rem}
+/* modal e carrinho */
+.ov{position:fixed;inset:0;background:rgba(8,16,40,.6);opacity:0;pointer-events:none;transition:.2s;z-index:40}
+.ov.on{opacity:1;pointer-events:auto}
+aside{position:fixed;top:0;right:0;height:100%;width:min(430px,100%);background:#fff;z-index:50;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
+aside.on{transform:none}
+.ah{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:2px solid var(--gold)}
+.ah h2{font-size:1.6rem}.x{background:none;border:0;font-size:1.9rem;color:var(--navy)}
+.items{flex:1;overflow:auto;padding:6px 20px}
+.it{display:grid;grid-template-columns:60px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.it img{width:60px;height:60px;border-radius:8px;object-fit:cover}
+.it b{display:block;font-size:.92rem;line-height:1.2}
+.qty{display:flex;align-items:center;gap:8px;margin-top:4px}
+.qty button{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font-weight:700}
+.rm{background:none;border:0;color:var(--red);font-size:.8rem;text-decoration:underline}
+.af{padding:14px 20px;border-top:1px solid var(--line);background:var(--sky)}
+.tot{display:flex;justify-content:space-between;font-size:1.2rem;font-weight:800;margin-bottom:10px;color:var(--navy)}
+.af .btn{width:100%;text-align:center;margin-bottom:8px}
+.af .btn:disabled{opacity:.5}
+.af .link{display:block;text-align:center;color:var(--navy);background:none;border:0;width:100%;text-decoration:underline}
+form{display:none;padding:0 20px 14px;overflow:auto;max-height:42vh}
+form.on{display:block}
+form label{display:block;font-size:.84rem;font-weight:700;margin:9px 0 3px;color:var(--navy)}
+form input,form select,form textarea{width:100%;padding:9px;border:1.5px solid var(--line);border-radius:8px;font:inherit}
+.note{font-size:.78rem;color:#51608a;margin-top:6px}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-46%);width:min(780px,94%);max-height:92vh;overflow:auto;background:#fff;border-radius:16px;z-index:60;display:none;grid-template-columns:1fr 1fr}
+.modal.on{display:grid}
+.modal img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.modal .m{padding:22px;display:flex;flex-direction:column;gap:6px;position:relative}
+.modal .x{position:absolute;right:10px;top:4px}
+.modal h3{font-family:"Cormorant Garamond",serif;font-size:1.9rem;color:var(--navy);line-height:1.05;padding-right:26px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);background:var(--navy);color:#fff;padding:12px 22px;border-radius:999px;z-index:70;transition:.25s;border:2px solid var(--gold)}
+.toast.on{transform:translate(-50%,0)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.car{max-width:420px;margin:0 auto;width:100%}.modal{grid-template-columns:1fr}}
+@media(max-width:640px){.logo .sb{display:none}.logo img{width:52px;height:52px}.logo .nm{font-size:1.15rem}.search{order:3;max-width:none;flex-basis:100%}.hrow{flex-wrap:wrap;gap:8px}.btn.alt{margin:10px 0 0}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.pr{font-size:1.15rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="topbar">Holambra · Peças exclusivas e artesanais · Frete combinado pelo WhatsApp · Retire na loja</div>
+<header>
+  <div class="hrow">
+    <a class="logo" href="#topo" aria-label="Marchesini di Roverbella, início">
+      <img src="img/logo.png" alt="Logo Marchesini di Roverbella">
+      <div><div class="nm">Marchesini di Roverbella</div><div class="sb">Souvenirs &amp; Presentes · Holambra</div></div>
+    </a>
+    <form class="search" id="sf" role="search" style="display:flex;padding:0;max-height:none;overflow:visible"><input id="q" type="search" placeholder="Buscar em toda a loja" aria-label="Buscar produtos"><button>Buscar</button></form>
+    <button class="cartbtn" id="openCart" aria-label="Abrir carrinho">Carrinho <span id="count">0</span></button>
+  </div>
+  <nav class="cats" id="nav" aria-label="Categorias"><div class="wrap"></div></nav>
+</header>
+
+<main id="topo">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Presentes feitos à mão, direto de Holambra</h1>
+    <p>Cerâmica de Keiko Otakeno, porcelana azul e branca, madeira Wood, Tucumã Ateliê e doces Sweet Valley. Escolha, coloque no carrinho e finalize pelo WhatsApp.</p>
+    <a class="btn" href="#destaques">Ver ofertas</a><a class="btn alt" href="#catalogo">Todos os produtos</a>
+  </div>
+  <div class="car" id="car" aria-roledescription="carrossel"></div>
+</div></div>
+<div class="perks"><div class="wrap">
+  <div><b>Peças exclusivas</b>Produção artesanal</div><div><b>Em até 3x sem juros</b>Combine com a loja</div><div><b>Retire em Holambra</b>Ou receba em casa</div><div><b>Embalagem para presente</b>Caixas Tucumã Ateliê</div>
+</div></div>
+
+<section><div class="wrap"><div class="sh"><h2>Compre por categoria</h2></div><div class="ctiles" id="ctiles"></div></div></section>
+<section id="destaques"><div class="wrap"><div class="sh"><h2>Ofertas em destaque</h2><a href="#catalogo">Ver tudo</a></div><div class="rail" id="rail1"></div></div></section>
+<section><div class="wrap"><div class="sh"><h2>Mais procurados</h2></div><div class="grid" id="top"></div></div></section>
+<section id="catalogo"><div class="wrap"><div class="sh"><h2>Todos os produtos</h2></div><div class="tabs" id="tabs" role="group" aria-label="Filtrar por categoria"></div><div class="grid" id="grid"></div></div></section>
+
+<div class="about" id="contato"><div class="wrap cols">
+  <div><h2>Marchesini di Roverbella</h2><p style="margin-top:8px">Loja de souvenirs e presentes em Holambra, a cidade das flores. Peças exclusivas e feitas artesanalmente, ideais para presentear ou decorar com estilo.</p></div>
+  <div><h2>Contato</h2><p style="margin-top:8px">E-mail: <a id="mailA" href="#"></a><br>WhatsApp: <a id="waA" href="#"></a><br>Holambra, São Paulo</p></div>
+</div></div>
+</main>
+<footer><div class="wrap"><div class="serif">Marchesini di Roverbella</div><p>Souvenirs &amp; Presentes · Holambra · <a id="mailB" href="#"></a></p><p style="margin-top:6px;font-size:.8rem">Preços e disponibilidade sujeitos a confirmação pela loja.</p></div></footer>
+
+<div class="ov" id="ov"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Detalhes do produto"></div>
+<aside id="cart" aria-label="Carrinho" aria-hidden="true">
+  <div class="ah"><h2>Seu carrinho</h2><button class="x" id="closeCart" aria-label="Fechar">×</button></div>
+  <div class="items" id="items"></div>
+  <form id="form">
+    <label for="fn">Nome</label><input id="fn" required autocomplete="name">
+    <label for="ft">Telefone / WhatsApp</label><input id="ft" required inputmode="tel" autocomplete="tel">
+    <label for="fe">E-mail</label><input id="fe" type="email" autocomplete="email">
+    <label for="fd">Entrega</label><select id="fd"><option>Retirar na loja em Holambra</option><option>Receber em casa (combinar frete)</option></select>
+    <label for="fo">Observações</label><textarea id="fo" rows="2"></textarea>
+    <p class="note">Ao enviar, abrimos o WhatsApp da loja com seu pedido pronto.</p>
+  </form>
+  <div class="af"><div class="tot"><span>Total</span><span id="total">R$ 0,00</span></div>
+    <button class="btn" id="go">Finalizar pedido</button><button class="link" id="more">Continuar comprando</button></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ===== CONFIGURAÇÃO (edite aqui) ===== */
+const LOJA={nome:"Marchesini di Roverbella",email:"contato@seudominio.com.br",whatsapp:"5519999999999"};
+const NBANNERS=9;
+/* Produto: [id, nome, categoria, marca, preço, arquivo da foto, descrição, preço antigo (opcional, mostra desconto), destaque(1)] */
+const P=[
+[1,"Suporte Coador de Café 102","Cerâmica Keiko","Keiko Otakeno",149.90,"coador","Coador de café em cerâmica artesanal, esmaltado em azul por dentro.",179.90,1],
+[2,"Prato Bolheira com Tampa","Cerâmica Keiko","Keiko Otakeno",189.90,"bolheira","Prato bolheira com tampa em cerâmica, esmalte verde acinzentado.",219.90,1],
+[3,"Prato de Bolo com Pé","Cerâmica Keiko","Keiko Otakeno",169.90,"prato-bolo","Prato de bolo com pé, feito à mão em cerâmica.",0,1],
+[4,"Prato Fundo Damasco","Cerâmica Keiko","Keiko Otakeno",79.90,"prato-damasco","Prato fundo com acabamento damasco e textura de espirais.",0,0],
+[5,"Trio Prato Bolha Sobremesa Flocos","Cerâmica Keiko","Keiko Otakeno",129.90,"trio-prato","Trio de pratos de sobremesa bicolor, azul e areia, com assinatura da artista.",159.90,1],
+[6,"Prato Raso de Sobremesa Havaí","Cerâmica Keiko","Keiko Otakeno",59.90,"prato-raso-havai","Prato raso de sobremesa em cerâmica salpicada.",0,0],
+[7,"Bowl Preto Havaí","Cerâmica Keiko","Keiko Otakeno",69.90,"bowl-havai","Bowl preto salpicado, ótimo para sopas e sobremesas.",0,0],
+[8,"Caneca de Sopa Ipires Damasco","Cerâmica Keiko","Keiko Otakeno",89.90,"caneca-sopa","Caneca de sopa com pires, esmalte damasco.",0,0],
+[9,"Queijeira Damasco","Cerâmica Keiko","Keiko Otakeno",99.90,"queijeira-damasco","Queijeira com tampa em cerâmica artesanal.",0,0],
+[10,"Pote com Tampa Mescla Vermelha","Cerâmica Keiko","Keiko Otakeno",79.90,"pote-vermelho","Pote com tampa em tons de vermelho e areia.",0,0],
+[11,"Prato Fundo com Trançado de Couro","Cerâmica Keiko","Peça artesanal",199.90,"prato-couro","Prato fundo esmaltado com borda trançada em couro. Peça única.",0,1],
+[12,"Pratinhos Azul e Caramelo","Cerâmica Keiko","Peça artesanal",24.90,"pratinhos-azul","Pratinhos bicolores em cerâmica, para petiscos e apoio.",0,0],
+[13,"Difusor Ânfora com Flores de Cerâmica","Difusores","Keiko Otakeno",119.90,"difusor-laranja","Difusor de ambiente em ânfora preta com flores laranja de cerâmica.",139.90,1],
+[14,"Difusor Vaso Verde Folhas","Difusores","Keiko Otakeno",99.90,"difusor-verde","Difusor em vaso verde com relevo de folhas e flores de cerâmica.",0,0],
+[15,"Difusor Ânfora com Galhos","Difusores","Keiko Otakeno",109.90,"difusor-galhos","Difusor em ânfora preta com galhos decorativos.",0,0],
+[16,"Xícara de Café Azul e Branca","Porcelana azul e branca","Porcelana",32.90,"xicara-azul","Xícara de café em porcelana pintada à mão.",0,1],
+[17,"Xícara com Pires Azul e Branca","Porcelana azul e branca","Porcelana",54.90,"xicara-pires","Xícara grande com pires, floral azul.",0,0],
+[18,"Queijeira Azul e Branca","Porcelana azul e branca","Porcelana",229.90,"queijeira-azul","Queijeira com tampa e botão azul, pintura floral.",269.90,1],
+[19,"Jarra Azul e Branca","Porcelana azul e branca","Porcelana",149.90,"jarra-azul","Jarra de porcelana com floral azul.",0,0],
+[20,"Porta-Joias Coração","Porcelana azul e branca","Porcelana",59.90,"pj-coracao","Porta-joias em formato de coração, azul e branco.",0,1],
+[21,"Porta-Joias Clássico","Porcelana azul e branca","Porcelana",54.90,"pj-classico","Porta-joias redondo com tampa e botão azul.",0,0],
+[22,"Travessas Azul e Branca","Porcelana azul e branca","Porcelana",89.90,"travessas-azul","Travessas retangulares e ovais em tamanhos variados. Preço a partir de.",0,0],
+[23,"Prato Raso Azul e Branco","Porcelana azul e branca","Porcelana",44.90,"prato-raso-azul","Prato raso de porcelana com floral azul.",0,0],
+[24,"Prato de Sobremesa Azul e Branco","Porcelana azul e branca","Porcelana",34.90,"prato-sobremesa-azul","Prato de sobremesa com floral azul.",0,0],
+[25,"Caixa Jardim Holandês","Tucumã Ateliê","Tucumã Ateliê",249.90,"caixa-jardim","Caixa com gaveta, listras azuis e flores. Peça exclusiva.",289.90,1],
+[26,"Porta-Ovos Artesanal","Tucumã Ateliê","Tucumã Ateliê",139.90,"porta-ovos","Porta-ovos com tela e tampo pintado à mão.",0,1],
+[27,"Caixa de Presente Poá Vermelha","Tucumã Ateliê","Tucumã Ateliê",119.90,"cx-poa","Caixa decorada com laço de juta e etiqueta Tucumã.",0,0],
+[28,"Caixa de Presente Azul com Rosa","Tucumã Ateliê","Tucumã Ateliê",119.90,"cx-azul","Caixa azul com fita de juta e rosa decorativa.",0,0],
+[29,"Caixa de Presente Xadrez Verde","Tucumã Ateliê","Tucumã Ateliê",119.90,"cx-verde","Caixa verde com quadrados dourados e rosa de papel.",0,0],
+[30,"Caixa de Presente Amarela","Tucumã Ateliê","Tucumã Ateliê",119.90,"cx-amarela","Caixa amarela com flor e folhagens secas.",0,0],
+[31,"Caixa de Presente Listrada","Tucumã Ateliê","Tucumã Ateliê",119.90,"cx-listrada","Caixa listrada em vermelho e verde com ráfia.",0,0],
+[32,"Bandeja Floral Dourada","Tucumã Ateliê","Tucumã Ateliê",89.90,"bandeja-flores","Bandeja de madeira com fundo dourado e flores pintadas.",0,0],
+[33,"Fruteira com Pé","Tucumã Ateliê","Tucumã Ateliê",279.90,"fruteira-pe","Fruteira decorada com borda de palha e pé de madeira.",0,0],
+[34,"Caixa Redonda Forrada Rosa","Tucumã Ateliê","Tucumã Ateliê",99.90,"puff-rosa","Caixa redonda forrada em tecido com acabamento dourado.",0,0],
+[35,"Caixa Redonda Forrada Listrada","Tucumã Ateliê","Tucumã Ateliê",99.90,"puff-listrado","Caixa redonda forrada com franjas.",0,0],
+[36,"Tábua Wood com Alça Redonda","Madeira Wood","Wood",149.90,"tabua-alca","Tábua de madeira nobre com furo para pendurar. Ideal para servir e cortar.",179.90,1],
+[37,"Tábua Wood Alça Oval","Madeira Wood","Wood",139.90,"tabua-redonda","Tábua de madeira com alça arredondada.",0,0],
+[38,"Tábua Wood Alça Triangular","Madeira Wood","Wood",139.90,"tabua-triangulo","Tábua de madeira com alça triangular e canaleta.",0,0],
+[39,"Tábua Wood Listrada","Madeira Wood","Wood",169.90,"tabua-listrada","Tábua com listras de madeiras claras e escuras.",0,0],
+[40,"Tábua Grande para Servir","Madeira Wood","Wood",219.90,"tabua-grande","Tábua grande de madeira maciça para servir.",0,0],
+[41,"Luminária de Madeira Rústica","Madeira Wood","Wood",329.90,"luminaria","Luminária de madeira rústica com lâmpada decorativa.",0,0],
+[42,"Tamancos Holanda Pintados","Madeira Wood","Holanda",89.90,"tamancos","Tamancos holandeses de madeira, pintados à mão. Lembrança de Holambra.",0,1],
+[43,"Bananada 200g","Doces Sweet Valley","Sweet Valley",19.90,"bananada","Doce artesanal de banana em barra.",0,0],
+[44,"Goiabada Cascão 400g","Doces Sweet Valley","Sweet Valley",29.90,"goiabada-cascao","Goiabada cascão de sabor intenso.",0,1],
+[45,"Goiabada Cascão Premium (lata)","Doces Sweet Valley","Sweet Valley",39.90,"goiabada-premium","Goiabada cascão premium em lata.",0,0],
+[46,"Abóbora Cremosa 400g","Doces Sweet Valley","Sweet Valley",27.90,"abobora","Doce cremoso de abóbora.",0,0],
+[47,"Banana Cremosa Zero 430g","Doces Sweet Valley","Sweet Valley",27.90,"banana-zero","Doce cremoso de banana, versão zero.",0,0],
+[48,"Caixa Variada com 3 Delícias","Doces Sweet Valley","Sweet Valley",89.90,"caixa-3-doces","Caixa para presente com goiabada cascão, mamão em calda e abóbora com coco.",109.90,1]
+];
+/* ====================================== */
+const $=s=>document.querySelector(s),brl=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const prods=P.map(a=>({id:a[0],nome:a[1],cat:a[2],marca:a[3],preco:a[4],img:`img/${a[5]}.jpg`,desc:a[6],old:a[7],dest:a[8]}));
+const cats=[...new Set(prods.map(p=>p.cat))];
+let cat="Todos",busca="",cart=[];
+try{cart=JSON.parse(localStorage.getItem("mdr_cart2")||"[]")}catch(e){}
+const slug=s=>s.normalize("NFD").replace(/[^\w]+/g,"-");
+$("#mailA").href=$("#mailB").href="mailto:"+LOJA.email;$("#mailA").textContent=$("#mailB").textContent=LOJA.email;
+$("#waA").href="https://wa.me/"+LOJA.whatsapp;$("#waA").textContent="Chamar no WhatsApp";
+
+function card(p){const off=p.old?Math.round((1-p.preco/p.old)*100):0;
+ return `<article class="card">${off?`<span class="off">${off}% OFF</span>`:""}
+ <button class="ph" data-v="${p.id}" aria-label="Ver ${p.nome}"><img src="${p.img}" alt="${p.nome}" loading="lazy"></button>
+ <div class="cb"><small>${p.marca}</small><h3>${p.nome}</h3>${p.old?`<div class="old">${brl(p.old)}</div>`:""}
+ <div class="pr ${p.old?"":"s"}">${brl(p.preco)}</div><div class="par">em até 3x de ${brl(p.preco/3)} sem juros</div>
+ <button class="add" data-id="${p.id}">Adicionar ao carrinho</button></div></article>`}
+function topo(){
+ $("#nav .wrap").innerHTML=cats.map(c=>`<a href="#catalogo" data-c="${c}">${c}</a>`).join("");
+ $("#ctiles").innerHTML=cats.map(c=>{const p=prods.find(x=>x.cat===c&&x.dest)||prods.find(x=>x.cat===c);return `<a class="ct" href="#catalogo" data-c="${c}"><img src="${p.img}" alt="" loading="lazy"><span>${c}</span></a>`}).join("");
+ $("#rail1").innerHTML=prods.filter(p=>p.old).map(card).join("");
+ $("#top").innerHTML=prods.filter(p=>p.dest&&!p.old).slice(0,8).map(card).join("");
+}
+function tabs(){$("#tabs").innerHTML=["Todos",...cats].map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("")}
+function lista(){
+ const l=prods.filter(p=>(cat==="Todos"||p.cat===cat)&&(p.nome+p.marca+p.cat+p.desc).toLowerCase().includes(busca));
+ $("#grid").innerHTML=l.length?l.map(card).join(""):`<p class="empty">Nenhum produto encontrado. Tente outra busca ou categoria.</p>`}
+const total=()=>cart.reduce((s,i)=>s+i.q*prods.find(p=>p.id===i.id).preco,0);
+function desenha(){
+ $("#count").textContent=cart.reduce((s,i)=>s+i.q,0);$("#total").textContent=brl(total());
+ $("#items").innerHTML=cart.length?cart.map(i=>{const p=prods.find(x=>x.id===i.id);return `<div class="it"><img src="${p.img}" alt="">
+ <div><b>${p.nome}</b><span>${brl(p.preco)}</span><div class="qty"><button data-m="${p.id}" aria-label="Diminuir">−</button>${i.q}<button data-p="${p.id}" aria-label="Aumentar">+</button></div></div>
+ <button class="rm" data-r="${p.id}">Remover</button></div>`}).join(""):`<p class="empty" style="padding:30px 0;text-align:center">Seu carrinho está vazio. Escolha uma peça na loja.</p>`;
+ $("#go").disabled=!cart.length;try{localStorage.setItem("mdr_cart2",JSON.stringify(cart))}catch(e){}}
+function fecha(){["#cart","#ov","#modal"].forEach(s=>$(s).classList.remove("on"));$("#cart").setAttribute("aria-hidden","true");$("#form").classList.remove("on");$("#go").textContent="Finalizar pedido"}
+function abreCart(){$("#cart").classList.add("on");$("#ov").classList.add("on");$("#cart").setAttribute("aria-hidden","false")}
+let tt;function aviso(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),1700)}
+function add(id){const i=cart.find(x=>x.id===id);i?i.q++:cart.push({id,q:1});desenha();aviso("Adicionado ao carrinho")}
+function vis(id){const p=prods.find(x=>x.id===id);
+ $("#modal").innerHTML=`<img src="${p.img}" alt="${p.nome}"><div class="m"><button class="x" onclick="fecha()" aria-label="Fechar">×</button><small>${p.marca} · ${p.cat}</small><h3>${p.nome}</h3><p>${p.desc}</p>
+ ${p.old?`<div class="old">${brl(p.old)}</div>`:""}<div class="pr">${brl(p.preco)}</div><div class="par">em até 3x de ${brl(p.preco/3)} sem juros</div>
+ <button class="btn" style="margin-top:12px;border:0" onclick="add(${p.id});fecha();abreCart()">Comprar agora</button><button class="add" onclick="add(${p.id})">Adicionar ao carrinho</button></div>`;
+ $("#modal").classList.add("on");$("#ov").classList.add("on")}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-id],[data-v],[data-c],[data-p],[data-m],[data-r]");if(!t)return;const d=t.dataset;
+ if(d.id)add(+d.id);
+ else if(d.v)vis(+d.v);
+ else if(d.c){cat=d.c;tabs();lista()}
+ else if(d.p||d.m||d.r){const id=+(d.p||d.m||d.r),i=cart.find(x=>x.id===id);
+  if(d.p)i.q++;if(d.m){i.q--;if(i.q<1)cart=cart.filter(x=>x.id!==id)}if(d.r)cart=cart.filter(x=>x.id!==id);desenha()}});
+$("#sf").onsubmit=e=>{e.preventDefault();busca=$("#q").value.toLowerCase().trim();cat="Todos";tabs();lista();$("#catalogo").scrollIntoView()};
+$("#q").oninput=e=>{if(!e.target.value){busca="";lista()}};
+$("#openCart").onclick=abreCart;$("#closeCart").onclick=$("#ov").onclick=$("#more").onclick=fecha;
+document.onkeydown=e=>{if(e.key==="Escape")fecha()};
+$("#go").onclick=()=>{const f=$("#form");
+ if(!f.classList.contains("on")){f.classList.add("on");$("#go").textContent="Enviar pedido pelo WhatsApp";f.scrollIntoView({behavior:"smooth"});return}
+ if(!f.reportValidity())return;
+ const l=cart.map(i=>{const p=prods.find(x=>x.id===i.id);return `• ${i.q}x ${p.nome} — ${brl(p.preco*i.q)}`});
+ const m=`Olá! Quero fazer um pedido na ${LOJA.nome}:\n\n${l.join("\n")}\n\nTotal: ${brl(total())}\n\nNome: ${$("#fn").value}\nTelefone: ${$("#ft").value}\nE-mail: ${$("#fe").value||"-"}\nEntrega: ${$("#fd").value}\nObs.: ${$("#fo").value||"-"}`;
+ window.open("https://wa.me/"+LOJA.whatsapp+"?text="+encodeURIComponent(m),"_blank")};
+/* carrossel */
+(function(){const c=$("#car");let h="",n=NBANNERS,k=0,t;
+ for(let i=1;i<=n;i++)h+=`<div class="sl${i===1?" on":""}"><img src="img/banner${i}.jpg" alt="Banner ${i} da Marchesini di Roverbella"${i>1?' loading="lazy"':""}></div>`;
+ c.innerHTML=h+`<button class="ar l" aria-label="Anterior">‹</button><button class="ar r" aria-label="Próximo">›</button><div class="dots">${"<i></i>".repeat(n)}</div>`;
+ const s=c.querySelectorAll(".sl"),d=c.querySelectorAll(".dots i");
+ const go=x=>{k=(x+n)%n;s.forEach((e,i)=>e.classList.toggle("on",i===k));d.forEach((e,i)=>e.classList.toggle("on",i===k))};
+ const run=()=>{clearInterval(t);if(!matchMedia("(prefers-reduced-motion:reduce)").matches)t=setInterval(()=>go(k+1),4500)};
+ c.querySelector(".l").onclick=()=>{go(k-1);run()};c.querySelector(".r").onclick=()=>{go(k+1);run()};
+ d.forEach((e,i)=>e.onclick=()=>{go(i);run()});go(0);run()})();
+topo();tabs();lista();desenha();
+</script>
+</body>
+</html>
